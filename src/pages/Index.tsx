@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { SimulationCanvas } from '@/components/SimulationCanvas';
 import { ControlPanel } from '@/components/ControlPanel';
+import { MaxwellExplanation } from '@/components/MaxwellExplanation';
 
 const Index = () => {
   const [frequency, setFrequency] = useState(1);
@@ -36,6 +37,11 @@ const Index = () => {
               waveType={waveType}
             />
           </div>
+        </div>
+        
+        {/* Sección educativa */}
+        <div className="mt-8">
+          <MaxwellExplanation />
         </div>
       </div>
     </div>
